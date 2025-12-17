@@ -1,7 +1,7 @@
 
 
 import React from 'react';
-import { Edit3, Sliders, Image, Type, Video, ArrowRight, Eraser, Scissors, Baby, Clock, Leaf, Shirt } from 'lucide-react';
+import { Edit3, Sliders, Image, Type, Video, Download, ArrowRight, Eraser, Scissors, Baby, Clock, Leaf, Shirt } from 'lucide-react';
 import { PageView } from '../types';
 
 interface ToolsSectionProps {
@@ -78,6 +78,13 @@ export const ToolsSection: React.FC<ToolsSectionProps> = ({ onNavigate }) => {
       title: 'Ghibli Art Generator',
       description: 'Turn your photos into magical Studio Ghibli anime style art. Lush backgrounds and whimsical vibes.',
       page: 'GHIBLI_ART_GENERATOR' as PageView,
+    },
+    {
+      id: 'youtube-downloader',
+      icon: <Download size={32} />,
+      title: 'YouTube Video Downloader',
+      description: 'Download YouTube videos in various qualities and formats. Fast and easy to use.',
+      page: 'YOUTUBE_DOWNLOADER' as PageView,
     },
   ];
 

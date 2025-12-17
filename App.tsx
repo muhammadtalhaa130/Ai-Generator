@@ -13,6 +13,7 @@ import { ChildhoodGenerator } from './components/ChildhoodGenerator';
 import { FutureMeGenerator } from './components/FutureMeGenerator';
 import { GhibliArtGenerator } from './components/GhibliArtGenerator';
 import { ClothChanger } from './components/ClothChanger';
+import YoutubeDownloader from './components/YoutubeDownloader';
 import { PageView } from './types';
 
 const App: React.FC = () => {
@@ -46,6 +47,8 @@ const App: React.FC = () => {
         return <GhibliArtGenerator />;
       case 'CLOTH_CHANGER':
         return <ClothChanger />;
+      case 'YOUTUBE_DOWNLOADER':
+        return <YoutubeDownloader />;
       case 'ABOUT':
         return <AboutPage />;
       case 'CONTACT':
